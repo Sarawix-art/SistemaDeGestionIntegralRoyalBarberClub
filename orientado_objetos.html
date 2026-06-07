@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orientado a Objetos - Royal Barber</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="img/logo.png" alt="Logo Royal Barber">
+            <h2>ROYAL BARBER CLUB</h2>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                <li class="nav-item has-dropdown">
+                    <a href="marco_teorico.html" class="nav-link">Marco Teórico</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="marco_teorico.html#introduccion">Introducción</a></li>
+                        <li><a href="marco_teorico.html#antecedentes">Antecedentes</a></li>
+                        <li><a href="marco_teorico.html#planteamiento">Planteamiento</a></li>
+                        <li><a href="marco_teorico.html#objetivos">Propositos del Estudio</a></li>
+                        <li><a href="marco_teorico.html#metodologia">Metodología</a></li>
+                        <li><a href="marco_teorico.html#justificacion">Justificación</a></li>
+                        <li><a href="marco_teorico.html#planificacionn">Planificación de Actividades</a></li> 
+
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="analisis_estructurado.html" class="nav-link">Análisis Estructurado</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="analisis_estructurado.html#dfd">Diagramas DFD</a></li>
+                        <li><a href="analisis_estructurado.html#diccionario">Diccionario de Datos</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="orientado_objetos.html" class="nav-link">Orientado A Objetos</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="orientado_objetos.html#actores">Actores del Sistema</a></li>
+                        <li><a href="orientado_objetos.html#uml">Diagramas UML</a></li>
+                        <li><a href="orientado_objetos.html#mer">Modelo Entidad Relacion</a></li>
+                        <li><a href="orientado_objetos.html#entrevista">Entrevista</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                <a href="videos.html" class="nav-link">Videos</a>
+            </li>
+                <li class="nav-item"><a href="contactos.html" class="nav-link">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1 class="titulo">III. ANÁLISIS Y DISEÑO ORIENTADO A OBJETOS</h1>
+        <section id="actores">
+            <h2 class="subtitulo">III.1. Actores del Sistema</h2>
+            <p><strong>CLIENTE</strong>, <strong>USUARIO</strong>, <strong>ADMINISTRADOR</strong>, <strong>BARBERO</strong>, <strong>ENCARGADO</strong>.</p>
+        </section>
+        <section id="uml">
+            <h2 class="subtitulo">III.2. Diagrama de casos de uso</h2>
+            <div class="card"><img src="img/casos_uso.png" alt="Casos de Uso"></div>
+            
+            <h2 class="subtitulo">III.3. Diagrama de Clases UML</h2>
+            <div class="card"><img src="img/uml_clases.png" alt="UML Clases"></div>
+        </section>
+            <h2 class="subtitulo">III.4. Modelo entidad relación</h2>
+            <div class="card"><img src="img/diagramaER.png" alt="Modelo ER"></div>
+        <section id="mer">
+
+        </section>
+
+        <section id="entrevista">
+            <h2 class="subtitulo">III.5. Entrevista Oficial</h2>
+            <p><strong>Parte 1: Introducción y Datos del Dueño / Visión del Negocio</strong></p>
+            <ul>
+                <li>Historia de la barbería: Víctor Manolo Calle Sánchez era barbero convencional con un trabajo estable en barberías ajenas. Hace aproximadamente 3 años y medio decidió emprender y abrió su propia barbería con el objetivo de brindar un mejor servicio a los clientes y crear un entorno más favorable para los barberos.</li>
+                <li>Nombre completo y cargo: Víctor Manolo Calle Sánchez Dueño y Administrador General. Además, es educador: los 10 barberos actuales aprendieron la profesión en su academia de barberos.</li>
+                <li>Visión a futuro: Crear una gran franquicia de barberías, ofreciendo los mejores servicios del mercado y construyendo un entorno cómodo y profesional para sus trabajadores.</li>
+            </ul>
+            
+            <p><strong>Parte 2: Información General del Negocio y Sucursales</strong></p>
+            <ul>
+                <li>Número de sucursales: 2 sucursales operativas + 1 academia de barberos.</li>
+                <li>Ubicaciones: Sucursal 1 Senkata, Sucursal 2 Villa Adela.</li>
+                <li>Personal total: 10 barberos. Horario de atención: 900 a.m. 900 p.m. (igual en ambas sucursales).</li>
+                <li>Días y meses pico: Meses de mayor ganancia (noviembre, diciembre y enero). Días de mayor afluencia (viernes, sábado y domingo).</li>
+            </ul>
+
+            <p><strong>Parte 3: Personal y Organización de Empleados</strong></p>
+            <ul>
+                <li>En el futuro: Desea incorporar un encargado por sucursal (con comisión extra) que controle inventario y otras tareas administrativas durante la semana.</li>
+                <li>Condiciones laborales: Los barberos trabajan fijos con horarios variables (jornada completa, medio tiempo o solo fines de semana). No utilizan contratos formales (se basa en confianza).</li>
+                <li>Cálculo de comisiones: Corte general: 50% para el barbero. Servicios que usan productos de la barbería (tintes, ondulaciones, lavados, exfoliantes, etc.): 3540% para el barbero.</li>
+                <li>Capacitaciones: Se realizan aproximadamente cada 2 meses. Solo para barberos con al menos 6 meses de antigüedad.</li>
+            </ul>
+
+            <p><strong>Parte 7: Inventario y Gestión de Productos</strong></p>
+            <ul>
+                <li>Deseos del sistema: Alertas automáticas de stock bajo y sugerencias de reorden. Control de caducidad y lotes. Diferenciar consumo interno vs. venta al público.</li>
+                <li>Colaboración con marcas: Actualmente trabajan con OLEUNBEATY. Desea registrar por marca: razón social, contacto, seminarios/capacitaciones ofrecidas y productos que proveen.</li>
+            </ul>
+
+            <h2 class="subtitulo">III.6. Árbol de problemas</h2>
+            <div class="card"></div><img src="img/arbol_problemas.jpg" alt="Árbol de Problemas"></div>
+        </section>
+    </main>
+    <footer>
+    <div class="footer-contenido">
+        <h3>ROYAL BARBER CLUB</h3>
+
+        <p>
+            Sistema de Gestión Integral para la administración de citas,
+            inventario, personal y reportes de Royal Barber Club.
+        </p>
+
+        <div class="footer-info">
+            <p>📍 Puente Rio Seco, Av. Juan Pablo II, Galería Manuel , La Paz, Bolivia</p>
+            <p>📞 +591 69712959</p>
+            <p>✉ royalbarberclub@gmail.com</p>
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+            © 2026 Royal Barber Club. Todos los derechos reservados.
+        </p>
+    </div>
+</footer>
+</body>
+</html>

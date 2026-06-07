@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marco Teórico - Royal Barber</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="img/logo.png" alt="Logo Royal Barber">
+            <h2>ROYAL BARBER CLUB</h2>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="index.html" class="nav-link">Inicio</a></li>
+                <li class="nav-item has-dropdown">
+                    <a href="marco_teorico.html" class="nav-link">Marco Teórico</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="marco_teorico.html#introduccion">Introducción</a></li>
+                        <li><a href="marco_teorico.html#antecedentes">Antecedentes</a></li>
+                        <li><a href="marco_teorico.html#planteamiento">Planteamiento</a></li>
+                        <li><a href="marco_teorico.html#objetivos">Propositos del Estudio</a></li>
+                        <li><a href="marco_teorico.html#metodologia">Metodología</a></li>
+                        <li><a href="marco_teorico.html#justificacion">Justificación</a></li>
+                        <li><a href="marco_teorico.html#planificacionn">Planificación de Actividades</a></li> 
+
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="analisis_estructurado.html" class="nav-link">Análisis Estructurado</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="analisis_estructurado.html#dfd">Diagramas DFD</a></li>
+                        <li><a href="analisis_estructurado.html#diccionario">Diccionario de Datos</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item has-dropdown">
+                    <a href="orientado_objetos.html" class="nav-link">Orientado A Objetos</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="orientado_objetos.html#actores">Actores del Sistema</a></li>
+                        <li><a href="orientado_objetos.html#uml">Diagramas UML</a></li>
+                        <li><a href="orientado_objetos.html#mer">Modelo Entidad Relacion</a></li>
+                        <li><a href="orientado_objetos.html#entrevista">Entrevista</a></li>
+                    </ul>
+                </li>
+                <li class="nav-item">
+                <a href="videos.html" class="nav-link">Videos</a>
+            </li>
+                <li class="nav-item"><a href="contactos.html" class="nav-link">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <h1 class="titulo">I. GENERALIDADES Y MARCO TEÓRICO</h1>
+        
+        <section id="introduccion">
+            <h2 class="subtitulo">I.1. Introducción</h2>
+            <p>Royal Barber Club es una empresa de servicios de barbería con presencia en la ciudad de El Alto, La Paz, que opera actualmente con dos sucursales ubicadas en Senkata y Villa Adela. Fundada hace aproximadamente tres años y medio por Víctor Manolo Calle Sánchez, la empresa ha crecido hasta contar con un equipo de 10 barberos, todos formados en su propia academia. A pesar de este crecimiento, la gestión del negocio continúa realizándose de forma manual y empírica, apoyándose en herramientas informales como WhatsApp, registros en papel y hojas de cálculo, lo que genera pérdida de información, errores en liquidaciones y dificultades para controlar el inventario de manera eficiente. Ante esta problemática, el presente proyecto propone el desarrollo de un Sistema de Gestión Integral para Royal Barber Club, una plataforma web que centralice y automatice los principales procesos operativos, administrativos y financieros del negocio. El sistema abarcará módulos de gestión de citas, control de inventarios, cálculo de comisiones, administración de personal y generación de reportes, con el objetivo de digitalizar las operaciones de ambas sucursales y brindar al administrador información confiable y en tiempo real para la toma de decisiones.</p>
+        </section>
+
+        <section id="antecedentes">
+            <h2 class="subtitulo">I.2. Antecedentes</h2>
+            <p>Royal Barber Club cuenta actualmente con dos sucursales estratégicas (Senkata y Villa Adela) en la ciudad de El Alto, La Paz. Históricamente, la gestión de citas y el control de inventarios se han realizado mediante herramientas genéricas (WhatsApp y hojas de cálculo), lo que dificulta la consolidación de datos. La empresa no solo ofrece servicios de barbería, sino que también gestiona capacitaciones internas y seminarios (asociados a marcas como OLEUNBEATY), lo que añade una capa de complejidad operativa que las soluciones comerciales estándar no cubren satisfactoriamente para la realidad boliviana.</p>
+        </section>
+
+        <section id="planteamiento">
+            <h2 class="subtitulo">I.3. Planteamiento del Problema</h2>
+            <p>Actualmente, Royal Barber Club opera bajo un esquema de gestión empírica y descentralizada. La información generada en las sucursales de Senkata y Villa Adela fluye a través de canales informales (como la mensajería instantánea y registros fisicos), lo que provoca un decaimiento de datos. Esta falta de estructura técnica deriva en tres conflictos críticos:</p>
+            <ul>
+                <li>Inconsistencia en el Control Financiero: El cálculo manual de comisiones (escalas del 35%, 40% y 50%) es propenso a errores humanos, lo que genera fricción e incertidumbre con el personal y falta de transparencia en las liquidaciones.</li>
+                <li>Desincronización de Procesos Operativos: La ausencia de citas previas sin un sistema automatizado provoca tiempos muertos provocando una subutilización de la capacidad instalada de los barberos.</li>
+                <li>Vulnerabilidad de Activos: La ausencia de un control de inventario con alertas de stock y caducidad impide una gestión eficiente de la cadena de suministro con proveedores.</li>
+            </ul>
+
+            <h2 class="subtitulo">I.4. Formulario del Problema</h2>
+            <p><strong>Problema Central:</strong> ¿De qué manera un sistema de información web centralizado optimizará la gestión administrativa, operativa y financiera en las sucursales de "Royal Barber Club"?</p>
+            <p><strong>Problemas Secundarios:</strong></p>
+            <ul>
+                <li>¿Cómo afecta la ausencia de un sistema automatizado de citas a la eficiencia operativa y al aprovechamiento de la capacidad instalada de los barberos en las sucursales de Senkata y Villa Adela?</li>
+                <li>¿De qué manera el control manual e informal del inventario de productos genera pérdidas económicas por falta de alertas de stock mínimo y control de caducidad en Royal Barber Club?</li>
+                <li>¿En qué medida el cálculo manual de comisiones escalonadas (35%, 40% y 50%) provoca errores e inconformidades en las liquidaciones del personal de las sucursales?</li>
+                <li>¿Cómo la dispersión y el registro informal de la información de clientes, asistencia y capacitaciones limitan la capacidad de análisis y toma de decisiones del administrador de Royal Barber Club?</li>
+            </ul>
+        </section>
+
+        <section id="objetivos">
+            <h2 class="titulo">I.5. Propositos del Estudio (Objetivos Generales y Objetivos)</h2>
+            <h2 class="subtitulo">5.1. Objetivo General</h2>
+            <p>Desarrollar un sistema de información web para la empresa "Royal Barber Club" que permitirá centralizar y automatizar la gestión operativa, el control de inventarios y la administración financiera de sus sucursales, reduciendo los errores humanos y optimizando el uso de la capacidad instalada.</p>
+            
+            <h2 class="subtitulo">5.2. Objetivos específicos</h2>
+            <ul>
+                <li>Identificar y registrar detalladamente los requerimientos funcionales y no funcionales del negocio mediante el levantamiento de información con el personal administrativo y barberos de las sucursales de Senkata y Villa Adela.</li>
+                <li>Diseñar un módulo de gestión de citas automatizado que elimine la descentralización y los registros manuales, permitiendo visibilizar los horarios libres y asignar barberos eficientemente para mitigar el desperdicio de tiempo.</li>
+                <li>Desarrollar un módulo de inventarios con alertas de stock mínimo y caducidad de productos, sustituyendo el seguimiento empírico actual por un control técnico y automatizado del flujo de insumos.</li>
+                <li>Implementar un motor de cálculo financiero automatizado para la liquidación de comisiones del personal basadas en las escalas establecidas (35%, 40% у 50%), garantizando la transparencia y precisión en el cruce de información.</li>
+                <li>Realizar pruebas de calidad, rendimiento y usabilidad del software, asegurando la correcta integración de los datos de ambas sucursales antes del despliegue final.</li>
+            </ul>
+        </section>
+
+        <section id="metodologia">
+            <h2 class="subtitulo">I.6. Método, medios e instrumentos</h2>
+            <p>Para el desarrollo del Sistema de Gestión Integral de Royal Barber Club, se emplearon los siguientes métodos de investigación:</p>
+            <ul>
+                <li><strong>Método Descriptivo:</strong> Se utilizó el método descriptivo para caracterizar la situación actual de Royal Barber Club en cuanto a sus procesos de gestión de citas, control de inventario, liquidación de comisiones y administración del personal. A través de la observación directa y la entrevista con el propietario y administrador general, Víctor Manolo Calle Sánchez, se identificaron los principales problemas operativos.</li>
+                <li><strong>Método Analítico:</strong> Se aplicó el método analítico para descomponer el problema central en sus componentes individuales y estudiar cada uno de forma independiente. El análisis de los problemas secundarios permitió definir los módulos específicos que debe incorporar el sistema: gestión de citas, inventario, finanzas, CRM y reportes.</li>
+                <li><strong>Método Bibliográfico / Documental:</strong> Se recurrió a la revisión documental y bibliográfica para construir el marco teórico y de antecedentes del proyecto. Se consultaron trabajos académicos previos sobre sistemas de gestión para negocios de servicios similares, así como fuentes especializadas.</li>
+                <li><strong>Método de Entrevista:</strong> Se realizó una entrevista estructurada con el propietario de Royal Barber Club, con el objetivo de recopilar información de primera fuente sobre los procesos actuales. La información obtenida fue determinante para formular el planteamiento del problema y los objetivos del proyecto.</li>
+            </ul>
+        </section>
+         <section id="justificacion">
+            <h2 class="subtitulo">I.7. Justificación y alcances</h2>
+            <p><strong>7.1. Justificación</strong></p>
+            <ul>
+                <li><strong>Justificación Técnica:</strong> El proyecto introduce un enfoque formal de ingeniería de software para reemplazar herramientas genéricas e informales (WhatsApp y registros fisicos) por una plataforma web integrada y robusta.</li>
+                <li><strong>Justificación Económica / Financiera:</strong> Al automatizar el cálculo de comisiones escalonadas y el cruce de datos, se eliminan las pérdidas por errores humanos en las liquidaciones. Además, un control eficiente del inventario evitará compras reactivas y pérdidas de capital por productos vencidos.</li>
+                <li><strong>Justificación Operativa:</strong> El sistema optimizará el tiempo de la capacidad instalada de los barberos. La visibilidad de los horarios y citas previas reducirá drásticamente los tiempos muertos en Senkata y Villa Adela.</li>
+            </ul>
+            <h2 class="subtitulo">1.8. Justificación y alcances</h2>
+            <p><strong>7.2. Alcances</strong></p>
+            <ul>
+                <li><strong>Alcance Funcional:</strong> El sistema incluirá la gestión y asignación de citas en tiempo real, el control automatizado de inventarios por sucursal con alertas de stock, y un módulo financiero para calcular la rentabilidad, productividad y comisiones (35%, 40% y 50%) del personal.</li>
+                <li><strong>Alcance Geográfico:</strong> El sistema centralizará exclusivamente la información y operaciones de las dos sucursales estratégicas actuales: Senkata y Villa Adela en la ciudad de El Alto.</li>
+                <li><strong>Límites:</strong> El sistema no contempla la facturación electrónica directa con el sistema tributario nacional en esta primera fase.</li>
+            </ul>
+        </section>
+        <section id="planificacionn">
+            <h2 class="titulo">I.8. Planificación de Actividades</h2>
+            <h2 class="subtitulo">8.1. DIAGRAMA DE GANT</h2>
+            <div class="card"><img src="img/DIAGRAMA_GANT.png" alt="DIAGRAMA DE GANT"  style="width:50%; height:auto; display:block; margin:auto; border: 2px solid #d4af37;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(212,175,55,0.4);
+"></div>
+            <h2 class="subtitulo">8.2. DIAGRMA DE PERT</h2>
+            <div class="card"><img src="img/DIAGRAMA_PERT.png" alt="DIAGRAMA DE PERT"  style="width:70%; height:auto; display:block; margin:auto; border: 2px solid #d4af37;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(212,175,55,0.4);
+"></div>
+        </section>
+    </main>
+    <footer>
+    <div class="footer-contenido">
+        <h3>ROYAL BARBER CLUB</h3>
+
+        <p>
+            Sistema de Gestión Integral para la administración de citas,
+            inventario, personal y reportes de Royal Barber Club.
+        </p>
+
+        <div class="footer-info">
+            <p>📍 Puente Rio Seco, Av. Juan Pablo II, Galería Manuel , La Paz, Bolivia</p>
+            <p>📞 +591 69712959</p>
+            <p>✉ royalbarberclub@gmail.com</p>
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+            © 2026 Royal Barber Club. Todos los derechos reservados.
+        </p>
+    </div>
+</footer>
+</body>
+</html>
